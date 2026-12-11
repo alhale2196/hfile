@@ -1,1 +1,26 @@
-.idea
+# Exclude everything
+/*
+
+# Except for default project files
+!/.github
+!/bin
+!/docs
+!/scripts
+!/src
+!/tests
+!.gitignore
+!AUTHORS
+!ChangeLog
+!CONTRIBUTING.md
+!LICENSE
+!pyproject.toml
+!README.md
+!requirements.txt
+
+# Exclude lock files
+*.lock.json
+
+# Exclude macOS legacy resource forks
+.DS_Store
+
+*__pycache__*
